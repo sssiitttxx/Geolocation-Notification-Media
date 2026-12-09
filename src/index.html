@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timeline</title>
+</head>
+<body>
+  <div class="app-container">
+    
+    <!-- Лента постов -->
+    <div class="timeline" id="timeline"></div>
+
+    <!-- Поле ввода внизу -->
+    <div class="input-container">
+      <input type="text" id="post-input" placeholder="Введите текст и нажмите Enter..." autocomplete="off">
+    </div>
+
+    <!-- Модалка для ручного ввода координат -->
+    <div class="modal hidden" id="coord-modal">
+      <div class="modal-content">
+        <h3>Не удалось получить координаты</h3>
+        <p>Введите координаты вручную (например: 51.50851, -0.12572)</p>
+        <input type="text" id="coord-input" placeholder="Широта, Долгота">
+        <p class="error-msg hidden" id="coord-error">Неверный формат</p>
+        <div class="modal-actions">
+          <button class="btn-cancel" id="btn-cancel">Отмена</button>
+          <button class="btn-ok" id="btn-ok">Сохранить</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
